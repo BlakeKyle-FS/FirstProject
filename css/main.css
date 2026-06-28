@@ -1,0 +1,238 @@
+/* Base setting of page: *, body, and wrapper */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS";
+  font-size: 1.2rem;
+  background-color: #ffd700;
+}
+
+#wrapper {
+  margin: 1rem auto;
+  border: 4px solid green;
+  width: 95%;
+  padding: 1.25rem;
+}
+
+/* Main heading styling */
+header {
+  text-align: center;
+  margin: 0rem;
+}
+
+h1 {
+  color: #ffd700;
+  background-color: green;
+  display: inline-block;
+  padding: 5px;
+  width: 24rem;
+  margin: 1rem auto;
+  text-align: center;
+  border: 3px solid #ff0000;
+  box-shadow: 5px 10px 5px black;
+  border-radius: 1rem;
+}
+
+/* Auto margins for img in my heading */
+#header-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Navigation links in my heading w/ flexbox */
+#navigation-list {
+  list-style: none; /* remove bullets */
+  display: flex; /* flex container */
+  flex-direction: row; /* horizontal layout */
+  justify-content: center; /* center nav items */
+  align-items: center; /* vertical alignment */
+  width: 100%; /* spacing between items */
+  padding: 0;
+  /* added the nav list to stay as scroll down for ease of access */
+  background-color: #ffd700;
+  border: 1.5px solid green;
+  border-radius: 0.5rem;
+
+  margin: 0 auto;
+  width: fit-content;
+}
+#navigation-list li {
+  margin: 8px; /* gap handles spacing */
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffd700;
+  padding: 0.5rem 0;
+  background: none;
+}
+
+/* link styling */
+a {
+  text-decoration: underline;
+  color: blue;
+}
+
+a:hover {
+  color: coral;
+}
+
+/* Main content layout w/ flexbox #2 */
+main {
+  display: flex; /* flex container */
+  flex-direction: row; /* horizontal layout */
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  justify-content: space-between; /* horizontal space between sections */
+  align-items: flex-start; /* vertical align of sections */
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* heading and text styles */
+h2 {
+  color: #008000;
+  margin-top: 3rem;
+  text-shadow: 2px 3px 2px black;
+}
+
+h3 {
+  color: #f00;
+}
+/* gradient text effect, red to black on left */
+p {
+  line-height: 1;
+  background: linear-gradient(50deg, red, black);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* gameplay list bullets */
+ul {
+  list-style: circle;
+}
+
+/* Free time added a little pciutre that comes in and heads out after 5 secinds */
+#zelda-run {
+  position: fixed;
+  bottom: 20px;
+  left: -150px;
+  width: 120px;
+  animation: runAcross 5s ease-out forwards;
+  pointer-events: none;
+}
+/* framing on the picture to go up and down then fade out */
+@keyframes runAcross {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  30% {
+    transform: translateX(30vw) translateY(-40px);
+  }
+  60% {
+    transform: translateX(60vw) translateY(0);
+  }
+  80% {
+    transform: translateX(80vw) translateY(-40px);
+  }
+  100% {
+    transform: translateX(135vw) translateY(0);
+  }
+}
+
+/* add wave effect into my main heading h1 */
+h1 {
+  line-height: 1;
+  background: repeating-linear-gradient(
+    90deg,
+    red 0%,
+    green 10%,
+    black 20%,
+    red 30%
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+
+  animation: wave 4s linear infinite;
+}
+@keyframes wave {
+  0% {
+    background-position: 0% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* contact form */
+
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#contact-form label {
+  display: block;
+  font-weight: bold;
+}
+
+#contact-form
+  input[type="text"]
+  #contact-form
+  input
+  [type="email"]
+  #contact-form
+  textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+  color: black;
+}
+
+/* checkbox for possible subscribers */
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: normal;
+}
+
+/* button to submit your questions */
+#submit-btn {
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#submit-btn:hover {
+  background-color: #3d566e;
+}
+
+/* aligning my contact form to the left */
+
+#contact {
+  flex: 1 1 100%;
+}
+
+#contact-form {
+  margin: 0;
+}

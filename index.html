@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An overview of the Legend of zelda series, including history, gameplay, characters, and cultural impact"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>The legend of Zelda - series overview</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>The Legend of Zelda</h1>
+      </header>
+      <nav>
+        <ul id="navigation-list">
+          <li><a href="#History">History</a></li>
+          <li><a href="#Gameplay">Gameplay</a></li>
+          <li><a href="#Characters">Characters</a></li>
+        </ul>
+      </nav>
+
+      <img
+        id="header-img"
+        src="images/Unknown.jpeg"
+        alt="Artwork from The Legend of Zelda series"
+        width="300"
+      />
+
+      <main>
+        <section id="History">
+          <h2>History of the Franchise</h2>
+          <p>
+            <strong>The legend of Zelda</strong> began in 1986, created by
+            <strong>Shigeru Miyamoto</strong> and
+            <strong>Takashi Tezuka</strong>. The inspiration came from
+            Miyamoto's explorations as a child through Japan's forests and
+            caves. The first game introduced a new kind of gameplay featuring
+            open exploration, puzzle solving, and a whole world full of
+            adventure and danger.
+          </p>
+          <h3>Early Development</h3>
+          <p>
+            The design philosophy, Miyamoto wanted to focus on freedom, over
+            rules. He wanted to make sure felt alive and mysterious, so there is
+            no fixed path, no order of things being done, and no hand-holding.
+            During development, when the game came to NES, Nintendo needed a new
+            solution to saving progress. Before Zelda most games had no way to
+            save that progress. Thus Nintendo developed a battery inside the
+            cartridge capable of saving your progress. A ground breaking
+            development which we owe huge thanks to Zelda devs.
+          </p>
+          <h3>Influence of Later Titles</h3>
+          <p>
+            The success of Zelda has had many and major influences on games
+            today by proving that gameplay could offer deep exploration,
+            non-linear progression, and puzzle driven mechanics and
+            explorations. It inspired titles such as
+            <em>Final Fantasy, Secret of Mana, Dark Souls</em>, and even modern
+            recent titles like <em>Skyrim and Elden Ring</em>. Also, Zelda's
+            dungeon-item formula, where key pieces or tools are required to
+            unlock a new part of the map became a blueprint for games across the
+            industry.
+          </p>
+        </section>
+
+        <section id="Gameplay">
+          <h2>Gameplay Elements</h2>
+          <p>
+            The series is known for puzzle-solving, exploration, and combat. The
+            dungeon-item formula is one of the biggest key elements, which makes
+            the player defeat a boss or overcome a puzzle to get a piece of gear
+            needed to unlock the next area or defeat another boss. Each game
+            introduces new mechanics while keeping the core formula intact.
+          </p>
+          <h3>Common Features</h3>
+          <ul>
+            <li>Dungeon Exploration</li>
+            <li>Enviromental Puzzles</li>
+            <li>Collectible items and upgrades</li>
+            <li>Boss battles</li>
+          </ul>
+        </section>
+
+        <section id="Characters">
+          <h2>Main Characters</h2>
+          <p>
+            Various characters in Zelda play a major role in player experience
+            throughout the franchise. The player avatar goes by <em>Link</em>,
+            courageous, adaptable, and always ready to protect his loved ones.
+            Then you have <em>Princess Zelda</em>, who often guides
+            <em>Link</em> through visions and magic offering strategic support
+            and offers the story more depth outside the princess that needs
+            rescued which most storylines involve. There are many other
+            characters, <em>Ganon, The Great Deku tree, Midna, Fi</em>, and
+            <em>Tingle</em> who all offer their own lore, humor, and guidance
+            throughout your journey.
+          </p>
+          <img
+            src="images/support.jpeg"
+            alt="Artwork from The Legend of Zelda series"
+            width="300"
+          />
+
+          <p>
+            Learn more on the official wikipedia page.
+            <a
+              href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda"
+              target="_blank"
+              >The Legend of Zelda on wikipedia</a
+            >
+          </p>
+        </section>
+
+        <!-- contact form section-->
+
+        <section>
+          <section id="contact">
+            <h2>Contact Me</h2>
+
+            <!-- form validation -->
+            <form id="contact-form" action="#"
+            method="post">
+            <label for="name">Your Name:</label>
+            <input 
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="enter your name"/>
+
+            <!-- email -->
+
+            <label for="email">Email Address:</label>
+            <input 
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="enter you email"
+            />
+
+            <!-- enter message -->
+
+            <label for="message">Message:</label>
+            <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            placeholder="write you message here"
+            ></textarea>
+
+            <!-- check box -->
+
+            <label for="subscribe" class="checkbox-label">
+              <input type="checkbox" id="subscribe" name="subscribe"/>
+              Sign me up for updates
+            </label>
+
+            <!-- submit button -->
+
+            <button type="submit" id="submit-btn">send message</button>
+            </form>
+
+        </section>
+      </main>
+      <footer>
+        <p>&copy; 2026 Student Project - Web Development</p>
+      </footer>
+      <img id="zelda-run" src="images/littlerunner.png" alt="zelda running" />
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
